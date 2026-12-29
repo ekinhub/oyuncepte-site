@@ -1,0 +1,21 @@
+{
+  "name": "OyunCepte — Okul Öncesi Eğitim, Orff & 3D Kış Yuvası",
+  "short_name": "OyunCepte",
+  "description": "3–6 yaş çocuklar, ebeveynler ve öğretmenler için 1.500+ oyun, 51 Orff & Ritim sahnesi ve 3D Kış Yuvası. %100 reklamsız ve çocuk güvenli.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF7F0",
+  "theme_color": "#EA580C",
+  "icons": [
+    {
+      "src": "./images/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
